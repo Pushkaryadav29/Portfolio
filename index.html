@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio UI</title>
+  <!-- Bootstrap CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="index.css"  rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark py-3">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Pushkar Yadav</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="project.html">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="https://github.com/Pushkaryadav29/">GitHub</a></li>
+        <li class="nav-item"><a class="nav-link" href="image/Pushkar Yadav -Python Developer resume.pdf" onclick="hireMe()">My resume</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<div class="container mt-5">
+  <div class="row align-items-center">
+
+    <div class="col-lg-6 mb-4">
+      <h1 class="hero-title">Hello I'm<br>the <span>Pushkar Yadav</span></h1>
+      <p class="hero-text mt-3">final-year BCA student at Invertis University, Bareilly, specializing in Python development and foundational web technologies. He has hands-on experience with projects in Python, SQL, and front-end development, including a To-Do List app, a Zomato homepage clone, and a Student Management System. Passionate about AI and software development, he is actively seeking internship or full-time opportunities to grow his skills and contribute to real-world projects.</p>
+      <p class="mt-2">Fresher</p>
+
+      <button class="btn-custom mt-4" onclick="hireMe()">Hire Me</button>
+      <button class="btn-dark-custom mt-4" onclick="myWork()">
+        <a href="project.html">My Work</a>
+      </button>
+    </div>
+
+    <div class="col-lg-6 text-center">
+      <img src="image/Media.jpg" class="profile-img" alt="Profile Image" />
+    </div>
+
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Very basic JS example
+console.log('Portfolio UI Loaded');
+
+// Button click alerts
+function hireMe() {
+  alert('Thank you for showing interest!');
+}
+function myWork() {
+  alert('Redirecting to projects...');
+}
+</script>
+
+
+</body>
+</html>

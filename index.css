@@ -1,0 +1,72 @@
+body {
+      background: #0d0f15;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    .hero-title { font-size: 3rem; font-weight: 700; }
+    .hero-title span { color: #f39c6b; }
+    .hero-text { max-width: 450px; }
+    .profile-img {
+      width: 80%;
+      border-radius: 15px;
+      object-fit: cover;
+      
+    }
+    .btn-custom {
+      background: #ccff66;
+      border-radius: 30px;
+      padding: 12px 28px;
+      margin-right: 10px;
+      font-weight: 600;
+      border: none;
+      color: #000;
+    }
+    .btn-dark-custom {
+      background: #1a1c22;
+      border-radius: 30px;
+      padding: 12px 28px;
+      font-weight: 600;
+      border: none;
+      color: #fff;
+    }
+    .btn-dark-custom a{
+      text-decoration: none;
+      color: #fff;
+    }
+    .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: repeat(2,1fr);
+  gap: 25px;
+  margin-top: 30px;
+  
+}
+.project-card{
+  background-color: salmon;
+  color: #000;
+  border: 1px solid white;
+  border-radius: 15px;
+  height: 210px;
+   width: 350px;
+  padding: 5px;
+}
+.project-card:hover{
+  background-color: salmon;
+  color: #000;
+  border: 5px solid white;
+  border-radius: 15px;
+  height: 211px;
+  width: 350px;
+  padding: 5px;
+}
+.github-btn{
+  text-decoration: none;
+  color: #000;
+  border: 2px solid black;
+  padding: 5px;
+  border-radius: 5px;
+
+}
+.github-btn:hover{
+  background-color: white;
+}
